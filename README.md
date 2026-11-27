@@ -32,11 +32,11 @@ I enjoy coding, video editing, designing interfaces, and turning random ideas in
 
 ### Homepage
 
-![Homepage](screenshots/homepage.png)
+![Homepage](https://kommodo.ai/i/Kmt1QnCqw4GXWDMuAz6o)
 
-### Projects Section
+### Stacks Section
 
-![Projects](screenshots/projects.png)
+![Stacks](https://kommodo.ai/i/Fjj6KOeYhtvLemqRiePH)
 
 ## Project Structure
 
@@ -58,18 +58,6 @@ I enjoy coding, video editing, designing interfaces, and turning random ideas in
     └── figma.webp
 ```
 
-## Getting Started
-
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Open the project folder.
-3. Open `index.html` in your browser.
-
-No installation required.
 
 ## Connect With Me
 
